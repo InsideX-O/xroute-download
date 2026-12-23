@@ -4,5 +4,11 @@
     "file":  "XRoute-диагностика-доступа.zip",
     "url":  "https://raw.githubusercontent.com/InsideX-O/xroute-download/main/XRoute-диагностика-доступа.zip",
     "size":  22036,
-    "sha256":  "16abc16dab77697c8f0d6f1abdfad213339e953a365aad1a71008dcd5bdfe7c1"
+    "sha256":  "16abc16dab77697c8f0d6f1abdfad213339e953a365aad1a71008dcd5bdfe7c1",
+    "installer":  {
+        "version":  "0.1.0",
+        "url":  "https://github.com/InsideX-O/xroute-download/releases/download/app-v0.1.0/XRoute-Setup-0.1.0.exe",
+        "size":  102015229,
+        "sha256":  "b49e74d48a8091951651e270c3e03895c345dd625fdd016de42e8bb0a961cf2d"
+    }
 }
