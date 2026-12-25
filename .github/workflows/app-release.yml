@@ -1,0 +1,24 @@
+# Release XRoute: the installer lies in the tag commit app-v<version>; third-party sources are taken from the previous release.
+name: app-release
+on:
+  push:
+    tags: ["app-v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          VER="${GITHUB_REF_NAME#app-v}"
+          BASE="https://github.com/${GITHUB_REPOSITORY}/releases/download/app-v26.12.2.1"
+          for f in WinDivert-2.2.2-source.tar.gz cygwin-3.4.10-1-src.tar.xz; do curl -fsSL "$BASE/$f" -o "$f"; done
+          grep -oE '`[^`]+`: `[0-9a-f]{64}`' NOTES.md | sed -E 's/`([^`]+)`: `([0-9a-f]{64})`/\2  \1/' > sums.txt
+          test "$(wc -l < sums.txt)" = 3
+          sha256sum -c sums.txt
+          gh release create "$GITHUB_REF_NAME" "XRoute-Setup-$VER.exe" WinDivert-2.2.2-source.tar.gz cygwin-3.4.10-1-src.tar.xz --verify-tag --latest --title "XRoute $VER" --notes-file NOTES.md
