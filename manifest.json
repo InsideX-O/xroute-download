@@ -6,9 +6,10 @@
     "size":  22036,
     "sha256":  "16abc16dab77697c8f0d6f1abdfad213339e953a365aad1a71008dcd5bdfe7c1",
     "installer":  {
-        "version":  "26.12.2001",
-        "url":  "https://github.com/InsideX-O/xroute-download/releases/download/app-v26.12.2.1/XRoute-Setup-26.12.2.1.exe",
-        "size":  6067966,
-        "sha256":  "299638b11157153042c927eb7a3489729d310f4e11f0680c3d6c0cb44b8a74f3"
+        "version":  "26.12.2002",
+        "release":  "1.0.0",
+        "url":  "https://github.com/InsideX-O/xroute-download/releases/download/app-v1.0.0/XRoute-Setup-1.0.0.exe",
+        "size":  6072141,
+        "sha256":  "6cf7b9b1bc400736344e52e3cdb730d75596cfada94d801c6c3c20e5e275e917"
     }
 }
