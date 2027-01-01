@@ -7,13 +7,21 @@
     "sha256": "16abc16dab77697c8f0d6f1abdfad213339e953a365aad1a71008dcd5bdfe7c1",
     "installer": {
         "version": "26.12.2002",
-        "release": "27.1.1",
-        "url": "https://github.com/InsideX-O/xroute-download/releases/download/app-v27.1.1/XRoute-Setup-27.1.1.exe",
-        "size": 23458047,
-        "sha256": "6e6df97c3f42265aa02a8a8c7a2aa92f8cd5b2ea6d4bc5dfce8719009e9f9f80",
-        "sig": "EFg7zKV/d5p872a2O21F1RsafuY82Z/rKoshaoiiAmp2NU9t3AKjt+/zflW2jggXRm/XnHb5iQ67YJO17yFEDA=="
+        "release": "27.1.2",
+        "url": "https://github.com/InsideX-O/xroute-download/releases/download/app-v27.1.2/XRoute-Setup-27.1.2.exe",
+        "size": 23593643,
+        "sha256": "5e74a4f132e71fadef2af94770dc05067625897d23a7ed5d9f1a98331cd7a6c7",
+        "sig": "zO724d68GsVUjze00lfcEHGDjgNLw8LQMt7cIFBtgjPKZPBy/YuLaEJs6VXAPe1eq8oV6LDnlOA00NAHkf+hBQ=="
     },
     "releases": [
+        {
+            "release": "27.1.2",
+            "date": "2027-01-01",
+            "url": "https://github.com/InsideX-O/xroute-download/releases/download/app-v27.1.2/XRoute-Setup-27.1.2.exe",
+            "size": 23593643,
+            "sha256": "5e74a4f132e71fadef2af94770dc05067625897d23a7ed5d9f1a98331cd7a6c7",
+            "sig": "zO724d68GsVUjze00lfcEHGDjgNLw8LQMt7cIFBtgjPKZPBy/YuLaEJs6VXAPe1eq8oV6LDnlOA00NAHkf+hBQ=="
+        },
         {
             "release": "27.1.1",
             "date": "2027-01-01",
